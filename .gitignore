@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Private Copilot project context
+ANJALI_PORTFOLIO_COPILOT_CONTEXT.md
+
+# Private certification document
+public/Applied AI Specialist.pdf
