@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
   <title>AP</title>
   <rect width="64" height="64" rx="12" fill="#0B0F0E"/>
-  <path d="M14 47V17h11.5c8.1 0 12.5 4 12.5 10.5S33.6 38 25.5 38H20v9h-6Zm6-14h5.2c4.4 0 6.8-1.7 6.8-5.5S29.6 22 25.2 22H20v11Z" fill="#F5F7F6"/>
-  <path d="M40 47V17h6v24h14v6H40Z" fill="#16A34A"/>
+  <path d="M9 47 20 17h7l11 30h-6.5l-2.3-6.5H16.8L14.5 47H9Zm9.8-12.5h8.4L23 22.6l-4.2 11.9Z" fill="#F5F7F6"/>
+  <path d="M39 47V17h9.8c7.1 0 11.2 3.7 11.2 9.5S55.9 36 48.8 36H45v11h-6Zm6-16h3.5c3.6 0 5.5-1.4 5.5-4.5S52.1 22 48.5 22H45v9Z" fill="#16A34A"/>
 </svg>
